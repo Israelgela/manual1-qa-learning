@@ -1,0 +1,13 @@
+-+code
+ 
+Test case ID:TC001
+Title: Login with valid username and password
+
+Steps:
+1. Open login page
+2. Enter valid username
+3. Enter valid password
+4. Click login button
+
+Expected Result:
+User should login successfully
